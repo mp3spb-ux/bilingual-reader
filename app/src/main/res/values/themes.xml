@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 1. Индиго (светлая, по умолчанию) -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#3F51B5</item>
+        <item name="android:colorPrimaryDark">#303F9F</item>
+        <item name="android:colorAccent">#3F51B5</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="primaryText">#212121</item>
+        <item name="accentText">#5C6BC0</item>
+        <item name="groupBg">#E8EAF6</item>
+        <item name="groupText">#283593</item>
+        <item name="highlightBg">#FFF3C4</item>
+        <item name="highlightText">#5D4037</item>
+    </style>
+
+    <!-- 2. Тёмная -->
+    <style name="AppThemeDark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#37474F</item>
+        <item name="android:colorPrimaryDark">#263238</item>
+        <item name="android:colorAccent">#4DB6AC</item>
+        <item name="android:windowBackground">#121212</item>
+        <item name="primaryText">#ECEFF1</item>
+        <item name="accentText">#80CBC4</item>
+        <item name="groupBg">#263238</item>
+        <item name="groupText">#80CBC4</item>
+        <item name="highlightBg">#4A4429</item>
+        <item name="highlightText">#FFE082</item>
+    </style>
+
+    <!-- 3. Сепия -->
+    <style name="AppThemeSepia" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#8D6E63</item>
+        <item name="android:colorPrimaryDark">#6D4C41</item>
+        <item name="android:colorAccent">#8D6E63</item>
+        <item name="android:windowBackground">#FAF3E7</item>
+        <item name="primaryText">#4E342E</item>
+        <item name="accentText">#8D6E63</item>
+        <item name="groupBg">#EFE3D0</item>
+        <item name="groupText">#5D4037</item>
+        <item name="highlightBg">#F0DFAE</item>
+        <item name="highlightText">#5D4037</item>
+    </style>
+
+    <!-- 4. Лесная -->
+    <style name="AppThemeForest" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#2E7D32</item>
+        <item name="android:colorPrimaryDark">#1B5E20</item>
+        <item name="android:colorAccent">#2E7D32</item>
+        <item name="android:windowBackground">#F4FAF2</item>
+        <item name="primaryText">#1F3521</item>
+        <item name="accentText">#388E3C</item>
+        <item name="groupBg">#DDEEDC</item>
+        <item name="groupText">#1B5E20</item>
+        <item name="highlightBg">#D9E8C5</item>
+        <item name="highlightText">#33691E</item>
+    </style>
+
+</resources>

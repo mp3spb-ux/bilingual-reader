@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="primaryText" format="color" />
+    <attr name="accentText" format="color" />
+    <attr name="groupBg" format="color" />
+    <attr name="groupText" format="color" />
+    <attr name="highlightBg" format="color" />
+    <attr name="highlightText" format="color" />
+</resources>

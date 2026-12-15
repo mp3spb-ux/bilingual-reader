@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+build/
+
+# Android
+local.properties
+*.iml
+.idea/
+
+# Подпись релизов (секреты не коммитим)
+keystore.properties
+release.keystore
+
+# Прочее
+.DS_Store

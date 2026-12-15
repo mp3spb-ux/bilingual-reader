@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Читалка</string>
+    <string name="add_book">＋ Добавить книгу</string>
+    <string name="books_empty">Пока нет книг.\nНажмите «Добавить книгу», чтобы создать первую.\nФормат JSON: {\"paragraphs\": [[ [\"основное\",\"перевод\"], … ], … ]}.\nСтарый формат слово|перевод тоже поддерживается.</string>
+    <string name="dialog_title">Название книги</string>
+    <string name="dialog_text">Текст книги</string>
+    <string name="ok">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete_title">Удалить книгу?</string>
+    <string name="add_group">＋ Группа</string>
+    <string name="dialog_title_group">Название группы</string>
+    <string name="delete_group_title">Удалить группу?</string>
+    <string name="delete_group_msg">Книги из группы вернутся в общий список.</string>
+    <string name="group_created">Группа «%1$s» создана</string>
+    <string name="group_renamed">Группа переименована</string>
+    <string name="group_deleted">Группа удалена</string>
+    <string name="moved_to_group">Книга перенесена в группу «%1$s»</string>
+    <string name="move_to_group">Перенести в группу</string>
+    <string name="move_root">Без группы (в корне)</string>
+    <string name="dialog_title_new_group">Новая группа</string>
+    <string name="books_empty_groups">Создайте группу или добавьте книгу.</string>
+    <string name="back_arrow">←</string>
+    <string name="swap_lang">⇄</string>
+    <string name="font_decrease">A−</string>
+    <string name="font_increase">A＋</string>
+    <string name="settings_icon">⚙</string>
+    <string name="settings_title">Настройки</string>
+    <string name="theme_row">Тема оформления</string>
+    <string name="theme_title">Тема оформления</string>
+    <string name="lang_row">Приоритетный язык</string>
+    <string name="lang_title">Приоритетный язык</string>
+</resources>
